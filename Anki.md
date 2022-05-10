@@ -1,8 +1,6 @@
-# Anki
+# Sample card layout
 
-## Sample card layout
-
-### Front template
+## Front template
 
 ```
 <div style="background-color: black; margin: 20px; margin-top: 50px;">
@@ -14,7 +12,7 @@
 <div class="tag">{{Tags}}</div>
 ```
 
-### Back template
+## Back template
 
 ```
 <div style="/* background-color: black;*/ margin: 20px; margin-top: 50px;">
@@ -36,7 +34,7 @@
 {{/Extra_info}}
 ```
 
-### Styling
+## Styling
 
 ```
 .card {
